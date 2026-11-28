@@ -1,5 +1,6 @@
 import DotField from '../components/DotField';
 import BounceCards from '@/components/BounceCards';
+import Cta from '@/components/Cta';
 import art1 from '@/assets/art-1.jpg'
 import art2 from '@/assets/art-2.jpg'
 import art3 from '@/assets/art-3.jpg'
@@ -11,7 +12,7 @@ const images = [art1, art2, art3, art4, art5, art6]
 
 export default function Home () {
     return (
-        <section className='relative h-screen w-screen bg-[#14161a]'>
+        <section className='relative h-screen w-screen'>
             <div className='relative w-screen h-screen'>
                 <DotField
                     gradientFrom="#5227FF"
@@ -38,7 +39,7 @@ export default function Home () {
                 />
             </div>
 
-            <div className='absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 flex flex-col align-center justify-center '>
+            <div className='absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center justify-center '>
                 <h1 className="text-4xl lg:text-6xl text-center tracking-wide lg:leading-18 text-white font-light font-heading">
                     Every piece has a story, <br /> come and hear it
                 </h1>
@@ -63,10 +64,12 @@ export default function Home () {
                     enableHover
                 />
 
-                <p className="font-body text-gray-300 leading-8 text-center w-1/2 left-1/2 relative -translate-x-1/2">
+                <p className="font-body text-gray-300 leading-8 text-center w-1/2 mb-12">
                     Explore handcrafted pieces made with care, each one carrying its own meaning, 
                     inspiration, and the artist's journey, waiting to be discovered and shared with you today.
                 </p>
+
+                <Cta cta={"Explore the gallery"} />
             </div>
         </section>
     )
