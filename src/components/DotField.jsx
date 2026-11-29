@@ -353,9 +353,9 @@ const DotField = ({
     maxRatio: clamp(maxDevicePixelRatio, 0.5, 3)
   };
   const settingsRef = useRef(settings);
-  settingsRef.current = settings;
 
   useEffect(() => {
+    settingsRef.current = settings;
     wakeRef.current?.();
   });
 
@@ -558,6 +558,7 @@ const DotField = ({
     };
 
     const onPointerMove = event => {
+      if (!settingsRef.current.interactive) return;
       const spot = locate(event);
       pointer.x = spot.x;
       pointer.y = spot.y;
@@ -565,6 +566,7 @@ const DotField = ({
       wake();
     };
     const onPointerDown = event => {
+      if (!settingsRef.current.interactive) return;
       const spot = locate(event);
       pointer.x = spot.x;
       pointer.y = spot.y;
@@ -573,11 +575,13 @@ const DotField = ({
       wake();
     };
     const onLeave = () => {
+      if (!settingsRef.current.interactive) return;
       pointer.inside = false;
       pointer.down = false;
       wake();
     };
     const onPointerUp = event => {
+      if (!settingsRef.current.interactive) return;
       pointer.down = false;
       if (event.pointerType !== 'mouse') pointer.inside = false;
       wake();

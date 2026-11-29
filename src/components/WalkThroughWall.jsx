@@ -2,11 +2,11 @@ import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Cta from '@/components/Cta';
-import art1 from '@/assets/art-1.jpg';
-import art2 from '@/assets/art-2.jpg';
-import art3 from '@/assets/art-3.jpg';
-import art4 from '@/assets/art-4.jpg';
-import art5 from '@/assets/art-5.jpg';
+import art1 from '@/assets/optimized/art-1.webp';
+import art2 from '@/assets/optimized/art-2.webp';
+import art3 from '@/assets/optimized/art-3.webp';
+import art4 from '@/assets/optimized/art-4.webp';
+import art5 from '@/assets/optimized/art-5.webp';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -75,7 +75,7 @@ export default function WalkThroughWall() {
       className="h-screen min-h-[620px] overflow-hidden bg-black text-white"
     >
       <div className="flex h-full flex-col">
-        <header className="px-6 pt-10 lg:px-16 lg:pt-12">
+        <header className="px-6 pt-10 lg:px-[13%] lg:pt-12">
           <p className="font-body text-xs font-semibold tracking-[0.2em] text-magenta">
             NOW SHOWING
           </p>
@@ -93,6 +93,8 @@ export default function WalkThroughWall() {
                     className="h-full w-full object-cover"
                     src={artwork.image}
                     alt={`${artwork.title} by ${artwork.artist}`}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <div className="artwork-plaque mt-4">

@@ -1,12 +1,12 @@
 import DotField from '../components/DotField';
 import BounceCards from '@/components/BounceCards';
 import Cta from '@/components/Cta';
-import art1 from '@/assets/art-1.jpg'
-import art2 from '@/assets/art-2.jpg'
-import art3 from '@/assets/art-3.jpg'
-import art4 from '@/assets/art-4.jpg'
-import art5 from '@/assets/art-5.jpg'
-import art6 from '@/assets/art-6.jpg'
+import art1 from '@/assets/optimized/art-1.webp'
+import art2 from '@/assets/optimized/art-2.webp'
+import art3 from '@/assets/optimized/art-3.webp'
+import art4 from '@/assets/optimized/art-4.webp'
+import art5 from '@/assets/optimized/art-5.webp'
+import art6 from '@/assets/optimized/art-6.webp'
 
 const images = [art1, art2, art3, art4, art5, art6]
 
@@ -29,7 +29,7 @@ export default function Home () {
                     glowIntensity={0}
                     baseOpacity={0.3}
                     waveAmplitude={0}
-                    speed={1}
+                    speed={0}
                     sparkle
                     interactive={false}
                     holdToZoom

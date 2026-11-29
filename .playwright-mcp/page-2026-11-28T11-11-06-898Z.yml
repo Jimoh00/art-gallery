@@ -1,0 +1,103 @@
+- generic [ref=e2]:
+  - generic [ref=e7]:
+    - heading "Every piece has a story, come and hear it" [level=1] [ref=e8]
+    - paragraph [ref=e10]: Explore handcrafted pieces made with care, each one carrying its own meaning, inspiration, and the artist's journey, waiting to be discovered and shared with you today.
+    - button "Explore the gallery" [ref=e11] [cursor=pointer]
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - paragraph [ref=e16]: NOW SHOWING
+      - heading "Echoes of Home" [level=2] [ref=e17]
+    - generic [ref=e19]:
+      - article [ref=e20]:
+        - img "Mama's Kitchen by Amara Okafor" [ref=e22]
+        - generic [ref=e23]:
+          - heading "Mama's Kitchen" [level=3] [ref=e24]
+          - paragraph [ref=e25]: Amara Okafor · Oil on canvas · 2024
+      - article [ref=e26]:
+        - img "Lagos at Dusk by Tunde Bello" [ref=e28]
+        - generic [ref=e29]:
+          - heading "Lagos at Dusk" [level=3] [ref=e30]
+          - paragraph [ref=e31]: Tunde Bello · Acrylic · 2023
+      - article [ref=e32]:
+        - img "Threads of Yesterday by Ngozi Eze" [ref=e34]
+        - generic [ref=e35]:
+          - heading "Threads of Yesterday" [level=3] [ref=e36]
+          - paragraph [ref=e37]: Ngozi Eze · Textile · 2025
+      - article [ref=e38]:
+        - img "The Last Ferry by Chidi Obi" [ref=e40]
+        - generic [ref=e41]:
+          - heading "The Last Ferry" [level=3] [ref=e42]
+          - paragraph [ref=e43]: Chidi Obi · Charcoal · 2022
+      - article [ref=e44]:
+        - img "Harmattan Light by Zainab Musa" [ref=e46]
+        - generic [ref=e47]:
+          - heading "Harmattan Light" [level=3] [ref=e48]
+          - paragraph [ref=e49]: Zainab Musa · Watercolor · 2024
+      - article [ref=e50]:
+        - paragraph [ref=e51]: PLAN YOUR VISIT
+        - heading "Come see the stories." [level=3] [ref=e52]
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - term [ref=e55]: "Dates:"
+            - definition [ref=e56]: Nov 15, 2026 to Jan 20, 2027
+          - generic [ref=e57]:
+            - term [ref=e58]: "Location:"
+            - definition [ref=e59]: Main Hall, Groud floor
+          - generic [ref=e60]:
+            - term [ref=e61]: "Price:"
+            - definition [ref=e62]: ₦3,000 adults, ₦1,500 students
+        - button "Book Ticket" [ref=e64] [cursor=pointer]
+  - generic [ref=e65]:
+    - generic [ref=e66]:
+      - paragraph [ref=e67]: MEET THE ARTISTS
+      - heading "The artists behind the work" [level=2] [ref=e68]
+    - generic [ref=e69]:
+      - generic [ref=e70]:
+        - generic:
+          - generic: 1st
+          - img "Kelechi Nwosu"
+          - generic:
+            - paragraph: Kelechi Nwosu
+            - paragraph: Oil painting
+      - generic [ref=e71]:
+        - generic:
+          - generic: 2nd
+          - img "Tunde Bello"
+          - generic:
+            - paragraph: Tunde Bello
+            - paragraph: Acrylic
+      - generic [ref=e72]:
+        - generic:
+          - generic: 3rd
+          - img "Amara Okafor"
+          - generic:
+            - paragraph: Amara Okafor
+            - paragraph: Textile art
+      - generic [ref=e73]:
+        - generic:
+          - generic: 4th
+          - img "Chidi Obi"
+          - generic:
+            - paragraph: Chidi Obi
+            - paragraph: Charcoal
+      - generic [ref=e74]:
+        - generic:
+          - generic: 5th
+          - img "Ife Adeyemi"
+          - generic:
+            - paragraph: Ife Adeyemi
+            - paragraph: Watercolor
+      - generic [ref=e75]:
+        - generic:
+          - generic: 6th
+          - img "Ngozi Eze"
+          - generic:
+            - paragraph: Ngozi Eze
+            - paragraph: Digital art
+      - generic [ref=e76]:
+        - generic:
+          - generic: 7th
+          - img "Emeka Umeh"
+          - generic:
+            - paragraph: Emeka Umeh
+            - paragraph: Sculpture
